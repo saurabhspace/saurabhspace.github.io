@@ -19,7 +19,7 @@ $('replay').onclick=()=>{
  hero.getAnimations({subtree:true}).filter(a=>a.animationName).forEach(a=>{a.currentTime=0;a.play()});
  $('enter').focus({preventScroll:true});
 };
-const eventTime=Date.parse('2026-12-26T13:00:00+05:30');
+const eventTime=Date.parse('2026-12-26T12:00:00+05:30');
 function clock(){
  const s=Math.ceil((eventTime-Date.now())/1000);
  if(s<=0){$('clock').hidden=true;$('clock').replaceChildren();return}
@@ -36,7 +36,7 @@ function language(){
  $('lang').lang=hindi?'en':'hi';
  $('sound').title=hindi?'संगीत':'Music';
  $('sound').setAttribute('aria-label',$('sound').title);
- const msg=hindi?'आयम इन्फ्राटेक के नए कार्यालय के शुभारंभ पर आप सादर आमंत्रित हैं। 26 दिसंबर 2026, दोपहर 1 बजे, पांवटा साहिब।':'Please join us for the opening of Ayam Infratech’s new office in Paonta Sahib on 26 December 2026 at 1:00 PM, followed by lunch.';
+ const msg=hindi?'आयम इन्फ्राटेक के नए कार्यालय के शुभारंभ पर आप सादर आमंत्रित हैं। 26 दिसंबर 2026, पांवटा साहिब। शुभारंभ दोपहर 12 बजे और भोजन दोपहर 1 बजे।':'Please join us for the opening of Ayam Infratech’s new office in Paonta Sahib on 26 December 2026 at 12:00 PM, followed by lunch at 1:00 PM IST.';
  $('share').href='https://wa.me/?text='+encodeURIComponent(msg+'\nhttps://saurabhspace.github.io/ayam/draft/');
  clock();
 }
